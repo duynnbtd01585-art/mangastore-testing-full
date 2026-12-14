@@ -141,9 +141,18 @@ public class HomePage {
     }
 
     public String waitForLatestToastText() {
-        wait.until(d -> !d.findElements(toastMessages).isEmpty());
-        List<WebElement> toasts = driver.findElements(toastMessages);
-        return toasts.get(toasts.size() - 1).getText().trim();
+        return wait.until(d -> {
+            List<WebElement> toasts = d.findElements(toastMessages);
+            if (toasts.isEmpty()) {
+                return null;
+            }
+            String text = toasts.get(toasts.size() - 1).getAttribute("textContent");
+            if (text == null) {
+                return null;
+            }
+            String trimmed = text.trim();
+            return trimmed.isEmpty() ? null : trimmed;
+        });
     }
 
     public void searchBook(String keyword) {
