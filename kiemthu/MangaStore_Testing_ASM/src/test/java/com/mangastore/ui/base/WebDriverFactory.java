@@ -35,7 +35,8 @@ public final class WebDriverFactory {
 
     public static WebDriver createDriver() {
         String requested = System.getProperty("browser", "auto").toLowerCase().trim();
-        boolean headless = Boolean.parseBoolean(System.getProperty("headless", "true"));
+        String defaultHeadless = "true".equalsIgnoreCase(System.getenv("CI")) ? "true" : "false";
+        boolean headless = Boolean.parseBoolean(System.getProperty("headless", defaultHeadless));
 
         boolean useEdge;
         if ("edge".equals(requested)) {

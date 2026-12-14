@@ -19,7 +19,7 @@
             <packaging>*</packaging>
         </packagings>
         <goals>
-            <goal>test-compile</goal>
+            <goal>process-test-classes</goal>
             <goal>surefire:test</goal>
         </goals>
         <properties>
@@ -34,7 +34,7 @@
             <packaging>*</packaging>
         </packagings>
         <goals>
-            <goal>test-compile</goal>
+            <goal>process-test-classes</goal>
             <goal>surefire:test</goal>
         </goals>
         <properties>
