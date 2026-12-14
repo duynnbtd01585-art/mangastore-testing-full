@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.mangastore</groupId>
+    <artifactId>manga-store-testing</artifactId>
+    <version>1.0.0</version>
+    <name>MangaStore Testing Assignment</name>
+    <description>Dự án Kiểm thử Nâng Cao Cùng AI (Java) - Website Bán Truyện Giấy Manga Store Nhóm 11</description>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>17</maven.compiler.release>
+        <junit.version>5.11.4</junit.version>
+        <testng.version>7.10.2</testng.version>
+        <selenium.version>4.27.0</selenium.version>
+        <extentreports.version>5.1.2</extentreports.version>
+        <testng.suite>testng.xml</testng.suite>
+    </properties>
+
+    <dependencies>
+        <!-- Y3: JUnit 5 Jupiter -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Y4 & Y5: TestNG -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>${testng.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Y4: Selenium WebDriver UI Automation -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>${selenium.version}</version>
+        </dependency>
+
+        <!-- Y5: Extent Reports -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>${extentreports.version}</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <release>${maven.compiler.release}</release>
+                </configuration>
+            </plugin>
+
+            <!-- Cấu hình Surefire chạy cả JUnit 5 (Unit Tests) và TestNG (Selenium UI Tests) -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
+                <executions>
+                    <execution>
+                        <id>default-test</id>
+                        <phase>test</phase>
+                        <goals>
+                            <goal>test</goal>
+                        </goals>
+                        <configuration>
+                            <includes>
+                                <include>**/*UnitTest.java</include>
+                            </includes>
+                            <dependenciesToScan>
+                                <dependency>org.junit.jupiter:junit-jupiter-engine</dependency>
+                            </dependenciesToScan>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>testng-ui-tests</id>
+                        <phase>test</phase>
+                        <goals>
+                            <goal>test</goal>
+                        </goals>
+                        <configuration>
+                            <classpathDependencyExcludes>
+                                <classpathDependencyExclude>org.junit.jupiter:junit-jupiter-engine</classpathDependencyExclude>
+                                <classpathDependencyExclude>org.junit.platform:junit-platform-engine</classpathDependencyExclude>
+                            </classpathDependencyExcludes>
+                            <suiteXmlFiles>
+                                <suiteXmlFile>${testng.suite}</suiteXmlFile>
+                            </suiteXmlFiles>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+    <profiles>
+        <!-- Profile chạy riêng nhóm smoke cho cả JUnit 5 (@Tag("smoke")) và TestNG (groups="smoke") -->
+        <profile>
+            <id>smoke</id>
+            <properties>
+                <groups>smoke</groups>
+                <testng.suite>smoke-testng.xml</testng.suite>
+            </properties>
+        </profile>
+    </profiles>
+</project>

@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MangaStore Full UI Automation Suite" verbose="1">
+    <test name="Selenium UI - Auth, Book CRUD, Membership &amp; Orders">
+        <classes>
+            <class name="com.mangastore.ui.tests.AuthSeleniumTest"/>
+            <class name="com.mangastore.ui.tests.BookCrudSeleniumTest"/>
+            <class name="com.mangastore.ui.tests.MembershipAndOrderSeleniumTest"/>
+        </classes>
+    </test>
+</suite>

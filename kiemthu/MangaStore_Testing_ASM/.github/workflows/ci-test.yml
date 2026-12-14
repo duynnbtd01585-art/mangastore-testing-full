@@ -1,0 +1,86 @@
+name: MangaStore CI - JUnit 5 & Selenium TestNG
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master, develop ]
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: "Test suite to run (smoke or all)"
+        required: true
+        default: "smoke"
+        type: choice
+        options:
+          - smoke
+          - all
+
+jobs:
+  smoke-tests:
+    name: Smoke Suite (JUnit 5 + Selenium TestNG)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+          cache: "maven"
+
+      - name: Set up Google Chrome for Headless Selenium
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      - name: Run Smoke Tests (JUnit 5 @Tag smoke + TestNG group smoke)
+        run: mvn -B test -Psmoke -Dbrowser=chrome -Dheadless=true
+
+      - name: Upload Smoke Test Reports (Surefire + ExtentReport)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mangastore-smoke-reports
+          path: |
+            target/surefire-reports/
+            target/reports/
+          retention-days: 14
+
+  full-regression-tests:
+    name: Full Regression Suite (All Unit + UI Tests)
+    needs: smoke-tests
+    if: github.event_name == 'push' || github.event.inputs.suite == 'all'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+          cache: "maven"
+
+      - name: Set up Google Chrome for Headless Selenium
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      - name: Run Full Test Suite (50 Unit + 12 Selenium UI Tests)
+        run: mvn -B test -Dbrowser=chrome -Dheadless=true
+
+      - name: Upload Full Test Reports (Surefire + ExtentReport)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mangastore-full-reports
+          path: |
+            target/surefire-reports/
+            target/reports/
+          retention-days: 14

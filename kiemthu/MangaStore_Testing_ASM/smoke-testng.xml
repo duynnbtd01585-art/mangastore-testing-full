@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MangaStore Smoke Suite" verbose="1">
+    <test name="Smoke UI Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.mangastore.ui.tests.AuthSeleniumTest"/>
+            <class name="com.mangastore.ui.tests.BookCrudSeleniumTest"/>
+            <class name="com.mangastore.ui.tests.MembershipAndOrderSeleniumTest"/>
+        </classes>
+    </test>
+</suite>

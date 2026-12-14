@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Quản Trị & Nghiệp Vụ Nhân Viên - Manga Store</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. SIDEBAR QUẢN TRỊ -->
+    <aside class="admin-sidebar">
+        <a href="admin.html" class="sidebar-brand">
+            <div class="sidebar-brand-icon">
+                <i class="fas fa-book-reader"></i>
+            </div>
+            <div>
+                <h3>MANGA ADMIN</h3>
+                <span>HỆ THỐNG QUẢN TRỊ V1.0</span>
+            </div>
+        </a>
+
+        <!-- Chỉ báo vai trò đang đăng nhập -->
+        <div class="sidebar-role-indicator">
+            <i class="fas fa-user-shield" style="color: #ff5722;"></i>
+            <div>
+                <div style="font-weight: 700; color: white;" id="sidebarRoleTitle">QUẢN LÝ HỆ THỐNG</div>
+                <div style="font-size: 0.75rem; color: #94a3b8;" id="sidebarUserName">Nguyễn Ngọc Bảo Duy</div>
+            </div>
+        </div>
+
+        <ul class="sidebar-menu">
+            <!-- TỔNG QUAN -->
+            <div class="sidebar-section-title">TỔNG QUAN</div>
+            <li class="sidebar-menu-item active" onclick="Admin.switchTab('dashboard', this)">
+                <i class="fas fa-chart-line"></i>
+                <span>Báo Cáo & Doanh Thu</span>
+            </li>
+
+            <!-- QUẢN LÝ NỘI DUNG (BIÊN TẬP VIÊN) -->
+            <div class="sidebar-section-title" id="secContent">QUẢN LÝ NỘI DUNG</div>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('books', this)">
+                <i class="fas fa-book"></i>
+                <span>Quản Lý Truyện</span>
+                <span class="sidebar-badge" id="badgeBooksCount" style="background: #3b82f6;">12</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('categories', this)">
+                <i class="fas fa-tags"></i>
+                <span>Phân Loại Danh Mục</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('stockPlan', this)">
+                <i class="fas fa-clipboard-list"></i>
+                <span>Kế Hoạch Nhập Kho</span>
+            </li>
+
+            <!-- CHĂM SÓC KHÁCH HÀNG & ĐƠN HÀNG -->
+            <div class="sidebar-section-title" id="secCSKH">CSKH & BÁN HÀNG</div>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('orders', this)">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Xử Lý Đơn Hàng</span>
+                <span class="sidebar-badge" id="badgePendingOrders">1</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('complaints', this)">
+                <i class="fas fa-headset"></i>
+                <span>Xử Lý Khiếu Nại</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('reviews', this)">
+                <i class="fas fa-comment-dots"></i>
+                <span>Duyệt Bình Luận</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('liveChat', this)">
+                <i class="fas fa-comments"></i>
+                <span>Trực Chat CSKH</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('membership', this)">
+                <i class="fas fa-crown" style="color: #f59e0b;"></i>
+                <span>Hạng Thành Viên & Điểm</span>
+            </li>
+
+            <!-- DÀNH RIÊNG CHO QUẢN LÝ / GIÁM ĐỐC -->
+            <div class="sidebar-section-title" id="secManager">QUẢN TRỊ & PHÊ DUYỆT</div>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('approvals', this)">
+                <i class="fas fa-check-double"></i>
+                <span>Duyệt Yêu Cầu Vượt Cấp</span>
+                <span class="sidebar-badge" id="badgeApprovals">2</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('pricing', this)">
+                <i class="fas fa-dollar-sign"></i>
+                <span>Cấu Hình Bảng Giá</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('combos', this)">
+                <i class="fas fa-boxes"></i>
+                <span>Combo Truyện Boxset</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('flashsale', this)">
+                <i class="fas fa-bolt"></i>
+                <span>Thiết Lập Flash Sale</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('vouchers', this)">
+                <i class="fas fa-ticket-alt"></i>
+                <span>Quản Lý Voucher</span>
+            </li>
+            <li class="sidebar-menu-item" onclick="Admin.switchTab('staffPerformance', this)">
+                <i class="fas fa-star-half-alt"></i>
+                <span>Đánh Giá Hiệu Suất</span>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- 2. MAIN WRAPPER -->
+    <div class="admin-main-wrap">
+        <!-- TOPBAR -->
+        <header class="admin-topbar">
+            <div class="topbar-left">
+                <span style="font-size: 0.85rem; font-weight: 700; color: #475569;">
+                    <i class="fas fa-user-tag"></i> Chọn vai trò trải nghiệm:
+                </span>
+                <select id="adminRoleSelector" class="topbar-role-selector" onchange="Admin.switchRole(this.value)">
+                    <option value="1">👑 Quản lý / Giám đốc: Nguyễn Ngọc Bảo Duy</option>
+                    <option value="2">📝 Nhân viên Nội dung: Nguyễn Ngọc Bảo Duy</option>
+                    <option value="3">🎧 Nhân viên CSKH: Nguyễn Ngọc Bảo Duy</option>
+                </select>
+            </div>
+
+            <div class="topbar-right">
+                <span id="adminDbStatusBadge" style="font-size: 0.78rem; padding: 4px 10px; border-radius: 20px; font-weight: 700; display: inline-flex; align-items: center; gap: 5px;"></span>
+                <a href="index.html" class="btn btn-outline btn-sm" style="font-size: 0.85rem;">
+                    <i class="fas fa-store"></i> Xem Cửa Hàng (Storefront)
+                </a>
+                <div class="user-profile-badge">
+                    <div class="avatar-circle" id="userAvatarText">QL</div>
+                    <div>
+                        <div style="font-weight: 700; font-size: 0.9rem;" id="userProfileName">Nguyễn Ngọc Bảo Duy</div>
+                        <div style="font-size: 0.75rem; color: #64748b;" id="userProfileRole">Quản lý cao cấp</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ADMIN BODY CONTENT -->
+        <main class="admin-body">
+
+            <!-- TAB 1: DASHBOARD & THỐNG KÊ DOANH THU -->
+            <section id="tab-dashboard" class="admin-tab-content">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-chart-line" style="color: #ff5722;"></i> Trung Tâm Báo Cáo & Thống Kê</h2>
+                        <p class="page-desc">Theo dõi doanh thu bán sách, tiến độ đơn hàng và cảnh báo tồn kho thời gian thực.</p>
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="Admin.exportReport()">
+                        <i class="fas fa-download"></i> Xuất Báo Cáo Doanh Thu
+                    </button>
+                </div>
+
+                <!-- Thống kê thẻ số liệu -->
+                <div class="stat-grid">
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span>TỔNG DOANH THU ĐƠN HÀNG</span>
+                            <h3 id="statTotalRevenue">0 đ</h3>
+                        </div>
+                        <div class="stat-icon revenue"><i class="fas fa-money-bill-wave"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span>TỔNG SỐ ĐƠN ĐÃ ĐẶT</span>
+                            <h3 id="statTotalOrders">0</h3>
+                        </div>
+                        <div class="stat-icon orders"><i class="fas fa-shopping-bag"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span>TỔNG ĐẦU TRUYỆN ĐANG BÁN</span>
+                            <h3 id="statTotalBooks">0</h3>
+                        </div>
+                        <div class="stat-icon books"><i class="fas fa-book"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span>SÁCH SẮP HẾT HÀNG (< 10)</span>
+                            <h3 id="statLowStock" style="color: #ef4444;">0</h3>
+                        </div>
+                        <div class="stat-icon alert"><i class="fas fa-exclamation-triangle"></i></div>
+                    </div>
+                </div>
+
+                <!-- Bảng sản phẩm bán chạy & Đơn gần đây -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="admin-card">
+                        <div class="admin-card-header">
+                            <h3><i class="fas fa-trophy" style="color: #eab308;"></i> Top Truyện Bán Chạy Nhất</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tên Truyện</th>
+                                        <th>Giá Bán</th>
+                                        <th>Đánh Giá</th>
+                                        <th>Tồn Kho</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="topSellingTableBody">
+                                    <!-- Render bằng JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="admin-card">
+                        <div class="admin-card-header">
+                            <h3><i class="fas fa-clock" style="color: #3b82f6;"></i> Đơn Hàng Mới Nhất Cần Xử Lý</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Mã Đơn</th>
+                                        <th>Khách Hàng</th>
+                                        <th>Tổng Tiền</th>
+                                        <th>Trạng Thái</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="recentOrdersTableBody">
+                                    <!-- Render bằng JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: QUẢN LÝ TRUYỆN (THÊM / SỬA / XÓA) -->
+            <section id="tab-books" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-book" style="color: #ff5722;"></i> Quản Lý Danh Sách Truyện</h2>
+                        <p class="page-desc">Thêm mới truyện giấy, cập nhật tồn kho, giá bán và thông tin tác giả.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.openAddBookModal()">
+                        <i class="fas fa-plus-circle"></i> Thêm Đầu Truyện Mới
+                    </button>
+                </div>
+
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Ảnh Bìa</th>
+                                    <th>Tên Truyện & Tác Giả</th>
+                                    <th>Danh Mục</th>
+                                    <th>Giá Bán</th>
+                                    <th>Tồn Kho</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="booksTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 3: QUẢN LÝ DANH MỤC -->
+            <section id="tab-categories" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-tags" style="color: #ff5722;"></i> Phân Loại Danh Mục Truyện</h2>
+                        <p class="page-desc">Tổ chức phân loại thể loại manga, comic, light novel.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.addCategoryPrompt()">
+                        <i class="fas fa-plus"></i> Thêm Thể Loại Mới
+                    </button>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã ID</th>
+                                    <th>Tên Thể Loại</th>
+                                    <th>Mô Tả</th>
+                                    <th>Số Lượng Truyện</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="categoryTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 5: KẾ HOẠCH NHẬP KHO -->
+            <section id="tab-stockPlan" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-clipboard-list" style="color: #ff5722;"></i> Kế Hoạch Nhập Kho Sách</h2>
+                        <p class="page-desc">Nhân viên nội dung lập kế hoạch bổ sung sách và gửi Quản lý phê duyệt.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.openCreateStockPlanModal()">
+                        <i class="fas fa-plus"></i> Lập Kế Hoạch Nhập Mới
+                    </button>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã KH</th>
+                                    <th>Tiêu Đề Kế Hoạch</th>
+                                    <th>Người Lập</th>
+                                    <th>Ngày Lập</th>
+                                    <th>Chi Tiết Nhập</th>
+                                    <th>Trạng Thái Duyệt</th>
+                                </tr>
+                            </thead>
+                            <tbody id="stockPlanTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 6: XỬ LÝ ĐƠN HÀNG (NV CSKH) -->
+            <section id="tab-orders" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-shipping-fast" style="color: #ff5722;"></i> Xác Nhận & Cập Nhật Đơn Hàng</h2>
+                        <p class="page-desc">Kiểm tra đơn mới, duyệt xuất kho và cập nhật tiến độ giao vận.</p>
+                    </div>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã Đơn</th>
+                                    <th>Khách Hàng & SĐT</th>
+                                    <th>Địa Chỉ Nhận</th>
+                                    <th>Tổng Tiền</th>
+                                    <th>Thanh Toán</th>
+                                    <th>Trạng Thái Đơn</th>
+                                    <th>Thao Tác Duyệt</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminOrdersTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 7: XỬ LÝ KHIẾU NẠI -->
+            <section id="tab-complaints" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-headset" style="color: #ff5722;"></i> Tiếp Nhận & Xử Lý Khiếu Nại</h2>
+                        <p class="page-desc">Giải quyết các vấn đề phản ánh từ độc giả về sách và dịch vụ.</p>
+                    </div>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Khách Hàng</th>
+                                    <th>Đơn Hàng</th>
+                                    <th>Nội Dung Khiếu Nại</th>
+                                    <th>Phản Hồi CSKH</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="complaintsTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 8: DUYỆT BÌNH LUẬN & ĐÁNH GIÁ -->
+            <section id="tab-reviews" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-comment-dots" style="color: #ff5722;"></i> Kiểm Duyệt Bình Luận & Đánh Giá</h2>
+                        <p class="page-desc">Phê duyệt hoặc từ chối các đánh giá của độc giả trước khi hiển thị công khai.</p>
+                    </div>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Tên Truyện</th>
+                                    <th>Người Đánh Giá</th>
+                                    <th>Số Sao</th>
+                                    <th>Nội Dung</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="reviewsAdminTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 9: TRỰC CHAT CSKH -->
+            <section id="tab-liveChat" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-comments" style="color: #ff5722;"></i> Bàn Trực Chat Khách Hàng Trực Tuyến</h2>
+                        <p class="page-desc">Trao đổi và giải đáp thắc mắc của độc giả theo thời gian thực.</p>
+                    </div>
+                </div>
+                <div class="admin-card" style="padding: 20px;">
+                    <div id="adminChatContainer" style="height: 380px; overflow-y: auto; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px; margin-bottom: 15px; display: flex; flex-direction: column; gap: 10px;">
+                        <!-- Render tin nhắn -->
+                    </div>
+                    <div style="display: flex; gap: 10px;">
+                        <input type="text" id="adminChatReplyInput" class="form-control" style="flex:1;" placeholder="Gõ câu trả lời gửi khách hàng..." onkeypress="if(event.key==='Enter') Admin.sendStaffReply()">
+                        <button class="btn btn-primary" onclick="Admin.sendStaffReply()"><i class="fas fa-reply"></i> Gửi Trả Lời</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 10: TRUNG TÂM PHÊ DUYỆT VƯỢT CẤP (QUẢN LÝ) -->
+            <section id="tab-approvals" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-check-double" style="color: #ff5722;"></i> Phê Duyệt Yêu Cầu Vượt Cấp (Quản Lý)</h2>
+                        <p class="page-desc">Duyệt yêu cầu hủy đơn hàng đặc biệt, duyệt đổi trả đền bù và phê duyệt kế hoạch nhập kho.</p>
+                    </div>
+                </div>
+
+                <!-- 1. Yêu cầu hủy đơn -->
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <h3><i class="fas fa-ban" style="color: #ef4444;"></i> Danh Sách Yêu Cầu Hủy Đơn Chờ Duyệt</h3>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã YC</th>
+                                    <th>Mã Đơn Hàng</th>
+                                    <th>Lý Do Hủy Của Khách</th>
+                                    <th>Ngày Gửi</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Quyết Định Quản Lý</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cancelRequestsTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 2. Yêu cầu đổi trả đền bù -->
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <h3><i class="fas fa-undo" style="color: #f59e0b;"></i> Yêu Cầu Đổi / Trả / Đền Bù Chờ Duyệt</h3>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã YC</th>
+                                    <th>Mã Đơn</th>
+                                    <th>Loại Yêu Cầu</th>
+                                    <th>Lý Do</th>
+                                    <th>Tiền Đề Xuất Đền Bù</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Quyết Định Quản Lý</th>
+                                </tr>
+                            </thead>
+                            <tbody id="returnRequestsTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 11: CẤU HÌNH BẢNG GIÁ (QUẢN LÝ) -->
+            <section id="tab-pricing" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-dollar-sign" style="color: #ff5722;"></i> Cấu Hình Bảng Giá Bán & Giá Nhập</h2>
+                        <p class="page-desc">Quản lý biên lợi nhuận, giá vốn và thiết lập giá niêm yết bán lẻ.</p>
+                    </div>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Mã BG</th>
+                                    <th>Tên Truyện</th>
+                                    <th>Giá Vốn (Nhập)</th>
+                                    <th>Giá Bán Lẻ</th>
+                                    <th>Lợi Nhuận Biên</th>
+                                    <th>Người Cấu Hình</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="pricingTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 12: COMBO TRUYỆN -->
+            <section id="tab-combos" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-boxes" style="color: #ff5722;"></i> Quản Lý Combo Truyện Boxset</h2>
+                        <p class="page-desc">Tạo các combo trọn bộ nhiều tập với giá ưu đãi để kích cầu mua sắm.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.openAddComboModal()">
+                        <i class="fas fa-plus"></i> Tạo Combo Mới
+                    </button>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Ảnh Bìa</th>
+                                    <th>Tên Combo</th>
+                                    <th>Giá Bán Combo</th>
+                                    <th>Giá Gốc Tổng</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="combosTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 13: FLASH SALE -->
+            <section id="tab-flashsale" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-bolt" style="color: #ff5722;"></i> Thiết Lập Chương Trình Flash Sale</h2>
+                        <p class="page-desc">Cấu hình khung giờ vàng giảm giá sốc với đồng hồ đếm ngược.</p>
+                    </div>
+                </div>
+                <div class="admin-card" style="padding: 20px;" id="flashSaleConfigContent">
+                    <!-- Render cấu hình Flash Sale -->
+                </div>
+            </section>
+
+            <!-- TAB 14: QUẢN LÝ VOUCHER -->
+            <section id="tab-vouchers" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-ticket-alt" style="color: #ff5722;"></i> Quản Lý Mã Giảm Giá (Voucher)</h2>
+                        <p class="page-desc">Phát hành mã khuyến mãi, thiết lập mức giảm giá và đơn hàng tối thiểu.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.openAddVoucherModal()">
+                        <i class="fas fa-plus"></i> Tạo Mã Voucher Mới
+                    </button>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Mã Code</th>
+                                    <th>Giá Trị Giảm</th>
+                                    <th>Đơn Tối Thiểu</th>
+                                    <th>Đã Dùng / Giới Hạn</th>
+                                    <th>Hạn Sử Dụng</th>
+                                    <th>Trạng Thái</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="vouchersTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 15: ĐÁNH GIÁ HIỆU SUẤT NHÂN VIÊN -->
+            <section id="tab-staffPerformance" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-star-half-alt" style="color: #ff5722;"></i> Đánh Giá Hiệu Suất Nhân Viên</h2>
+                        <p class="page-desc">Quản lý nhận xét và chấm điểm KPI cho nhân viên nội dung và nhân viên CSKH.</p>
+                    </div>
+                    <button class="btn btn-primary" onclick="Admin.openAddStaffReviewModal()">
+                        <i class="fas fa-plus"></i> Tạo Kỳ Đánh Giá Mới
+                    </button>
+                </div>
+                <div class="admin-card">
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Kỳ Đánh Giá</th>
+                                    <th>Nhân Viên Được Đánh Giá</th>
+                                    <th>Điểm KPI (Thang 10)</th>
+                                    <th>Nhận Xét Của Quản Lý</th>
+                                </tr>
+                            </thead>
+                            <tbody id="staffPerformanceTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB HẠNG THÀNH VIÊN & ĐIỂM TÍCH LŨY -->
+            <section id="tab-membership" class="admin-tab-content" style="display: none;">
+                <div class="page-header">
+                    <div>
+                        <h2 class="page-title"><i class="fas fa-crown" style="color: #f59e0b;"></i> Quản Lý Hạng Thành Viên & Điểm Tích Lũy</h2>
+                        <p class="page-desc">Theo dõi điểm tích lũy của khách hàng, cấp bậc hạng thành viên (Đồng, Bạc, Vàng) và quy chế tự động tặng voucher khi đạt mốc.</p>
+                    </div>
+                    <div>
+                        <button class="btn btn-outline" onclick="Admin.renderMembership()">
+                            <i class="fas fa-sync-alt"></i> Làm Mới
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Thống kê thành viên -->
+                <div class="metrics-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 24px;">
+                    <div class="metric-card">
+                        <div class="metric-icon" style="background: #eff6ff; color: #2563eb;">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-title">Tổng Khách Hàng</span>
+                            <span class="metric-value" id="memTotalUsers">0</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon" style="background: #fffbeb; color: #b45309;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-title">Hạng Vàng VIP (150đ+)</span>
+                            <span class="metric-value" id="memGoldUsers" style="color: #b45309;">0</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon" style="background: #f1f5f9; color: #475569;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-title">Hạng Bạc (50đ - 149đ)</span>
+                            <span class="metric-value" id="memSilverUsers" style="color: #475569;">0</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon" style="background: #fef3c7; color: #d97706;">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-title">Hạng Đồng (0đ - 49đ)</span>
+                            <span class="metric-value" id="memBronzeUsers" style="color: #d97706;">0</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon" style="background: #ecfdf5; color: #059669;">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="metric-info">
+                            <span class="metric-title">Tổng Điểm Tích Lũy</span>
+                            <span class="metric-value" id="memTotalPoints" style="color: #059669;">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quy định các mốc thăng hạng -->
+                <div class="admin-card" style="margin-bottom: 24px; border-left: 4px solid #f59e0b;">
+                    <h3 style="font-size: 1.05rem; font-weight: 700; color: #1e293b; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-info-circle" style="color: #f59e0b;"></i> Quy Chế Tích Điểm & Tự Động Thăng Hạng Lên Voucher
+                    </h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; font-size: 0.88rem;">
+                        <div style="background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 14px;">
+                            <div style="font-weight: 800; color: #b45309; font-size: 1rem; margin-bottom: 4px;">🥉 Hạng Đồng (0 - 49 điểm)</div>
+                            <div style="color: #78350f;">• Mặc định khi khách hàng tạo tài khoản.</div>
+                            <div style="color: #78350f;">• Mua hàng tích lũy <b>1 điểm</b> cho mỗi <b>10.000đ</b> chi tiêu.</div>
+                        </div>
+                        <div style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px;">
+                            <div style="font-weight: 800; color: #334155; font-size: 1rem; margin-bottom: 4px;">🥈 Hạng Bạc (50 - 149 điểm)</div>
+                            <div style="color: #475569;">• Đạt mốc từ 50 điểm tích lũy.</div>
+                            <div style="color: #16a34a; font-weight: 700;">🎁 Tự động tặng Voucher BAC20K giảm 20.000đ khi thăng hạng.</div>
+                        </div>
+                        <div style="background: #fffbeb; border: 1px solid #fcd34d; border-radius: 8px; padding: 14px;">
+                            <div style="font-weight: 800; color: #92400e; font-size: 1rem; margin-bottom: 4px;">🥇 Hạng Vàng VIP (Từ 150 điểm)</div>
+                            <div style="color: #78350f;">• Đạt mốc từ 150 điểm tích lũy (VIP Độc quyền).</div>
+                            <div style="color: #16a34a; font-weight: 700;">🎁 Tự động tặng Voucher VANG50K giảm 50.000đ khi thăng hạng.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Danh sách khách hàng và điểm -->
+                <div class="admin-card">
+                    <div class="admin-card-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <h3 class="admin-card-title"><i class="fas fa-list-ol"></i> Bảng Theo Dõi Khách Hàng, Điểm Tích Lũy & Hạng</h3>
+                        <div style="font-size: 0.85rem; color: #64748b;">
+                            <i class="fas fa-lightbulb" style="color: #f59e0b;"></i> Có thể tặng/cộng điểm trực tiếp để kiểm tra nâng hạng & phát voucher
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Khách Hàng</th>
+                                    <th>Email / SĐT</th>
+                                    <th>Điểm Tích Lũy (diem_tich_luy)</th>
+                                    <th>Hạng Thành Viên</th>
+                                    <th>Tổng Chi Tiêu</th>
+                                    <th>Số Đơn Hàng</th>
+                                    <th>Voucher Thăng Hạng</th>
+                                    <th>Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="membershipTableBody">
+                                <!-- Render JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL CHUNG CHO CÁC THAO TÁC THÊM MỚI -->
+    <div class="modal-overlay" id="adminActionModal">
+        <div class="modal-card" style="max-width: 600px;">
+            <div class="modal-header">
+                <h3 class="modal-title" id="adminModalTitle">Thao Tác Nghiệp Vụ</h3>
+                <button class="modal-close" onclick="Admin.closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="adminModalBody">
+                <!-- Nội dung form động -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
+

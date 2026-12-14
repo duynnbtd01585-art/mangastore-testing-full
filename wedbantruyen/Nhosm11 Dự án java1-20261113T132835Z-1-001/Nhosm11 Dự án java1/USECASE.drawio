@@ -1,0 +1,991 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="7azaKkHZ7wzWjCUYqA5P">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Hệ thống Quản lý Wedsite bán truyện" vertex="1">
+          <mxGeometry height="2020" width="1990" x="-130" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-18" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="215.47826086956547" y="210.63768115942048" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-28" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-26" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" x="-0.0383" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-43" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-3" connectable="0" parent="wJqL4Nd8h97cT7dryBX3-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.113" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-44" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.985;exitY=0.714;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitPerimeter=0;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-42" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-67" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-64" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-69" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-65" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-13" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;đăng nhập&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="95" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-46" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-13" value="&#xa;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-10" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="iPpA-cJNljtujXD4XLMK-7" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-11" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="iPpA-cJNljtujXD4XLMK-8" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-12" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="iPpA-cJNljtujXD4XLMK-9" value="&#xa;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-14" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;đăng Ký&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="95" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-17" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Đọc thử&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="240" x="330" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-19" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem chi tiết truyện" vertex="1">
+          <mxGeometry height="80" width="250" x="320" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-22" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Tìm kiếm &amp;amp; Lọc truyện&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="240" x="325" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-26" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Quản lý Giỏ hàng&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-27" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Đặt hàng &amp;amp; Thanh toán" vertex="1">
+          <mxGeometry height="80" width="230" x="335" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-42" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Theo dõi đơn hàng" vertex="1">
+          <mxGeometry height="80" width="250" x="320" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-64" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Đánh giá &amp;amp; Bình luận" vertex="1">
+          <mxGeometry height="80" width="240" x="330" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-65" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý tài khoản cá nhân" vertex="1">
+          <mxGeometry height="80" width="250" x="320" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-38" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-32" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-39" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-36" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-40" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-37" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-4" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Giám sát Nhân viên" vertex="1">
+          <mxGeometry height="100" width="150" x="1380" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-11" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thống kê doanh thu" vertex="1">
+          <mxGeometry height="80" width="220" x="835" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-14" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-9" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-15" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-10" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-1" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem Báo cáo &amp;amp; Doanh thu" vertex="1">
+          <mxGeometry height="100" width="150" x="1390" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-24" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=classic;endFill=1;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-17" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-25" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-18" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-26" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-20" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-27" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-19" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-2" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Quản lý Giá &amp;amp; Khuyến mãi" vertex="1">
+          <mxGeometry height="100" width="160" x="1380" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-33" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-29" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-34" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-31" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-35" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-30" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-3" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Duyệt công việc vượt cấp" vertex="1">
+          <mxGeometry height="110" width="170" x="1375" y="786" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-9" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thống kê sản phẩm bán chạy" vertex="1">
+          <mxGeometry height="70" width="220" x="835" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-10" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Báo cáo tồn kho &amp;amp; hàng chậm bán" vertex="1">
+          <mxGeometry height="70" width="230" x="830" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-12" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xuất báo cáo" vertex="1">
+          <mxGeometry height="60" width="220" x="835" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-13" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.997;entryY=0.606;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;flowAnimation=0;" target="pvIXHo5WsjHGpsArsC4E-11" value="&#xa;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-16" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="pvIXHo5WsjHGpsArsC4E-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.962;entryY=0.222;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="pvIXHo5WsjHGpsArsC4E-12" value="&#xa;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&#xa;&#xa;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-17" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Cấu hình bảng giá" vertex="1">
+          <mxGeometry height="70" width="220" x="835" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-18" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tạo Combo truyện" vertex="1">
+          <mxGeometry height="70" width="220" x="835" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-19" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thiết lập Flash Sale / Đợt giảm giá" vertex="1">
+          <mxGeometry height="80" width="220" x="835" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-20" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý Voucher / Mã giảm giá" vertex="1">
+          <mxGeometry height="70" width="220" x="835" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-78" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-70" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="wJqL4Nd8h97cT7dryBX3-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-79" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-70" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-76">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-70" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Nhân viên nội dung / Biên tập viên&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="280" y="1850" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-88" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-72" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.002;exitY=0.411;exitDx=0;exitDy=0;entryX=0.393;entryY=0.951;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;exitPerimeter=0;entryPerimeter=0;" target="wJqL4Nd8h97cT7dryBX3-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-89" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-72" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-72" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Nhân viên nội dung / Biên tập viên&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="170" x="1580" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-75" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thêm / Sửa / Xóa truyện" vertex="1">
+          <mxGeometry height="100" width="170" x="460" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-76" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Phân loại danh mục" vertex="1">
+          <mxGeometry height="100" width="180" x="250" y="1435" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-77" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Cập nhật chương / Tập mới" vertex="1">
+          <mxGeometry height="100" width="190" x="40" y="1435" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-80" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-70" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-94" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-83" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-95" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-83" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-92">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-1" connectable="0" parent="wJqL4Nd8h97cT7dryBX3-95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="-0.0416" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-96" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-83" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-83" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Nhân viên Chăm sóc khách hàng" vertex="1">
+          <mxGeometry height="90" width="170" x="980" y="1838" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-85" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xác nhận đơn hàng" vertex="1">
+          <mxGeometry height="100" width="170" x="1790" y="1435" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-86" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Cập nhật trạng thái giao hàng" vertex="1">
+          <mxGeometry height="100" width="180" x="1570" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-87" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý tồn kho" vertex="1">
+          <mxGeometry height="100" width="180" x="1350" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-90" edge="1" parent="wJqL4Nd8h97cT7dryBX3-1" source="wJqL4Nd8h97cT7dryBX3-72" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;dashed=1;dashPattern=8 8;" target="wJqL4Nd8h97cT7dryBX3-86">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-91" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Hỗ trợ trực tuyến" vertex="1">
+          <mxGeometry height="100" width="190" x="645" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-92" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xử lý khiếu nại" vertex="1">
+          <mxGeometry height="100" width="200" x="895" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-93" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Duyệt bình luận / Đánh giá" vertex="1">
+          <mxGeometry height="110" width="210" x="1120" y="1425" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-29" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Duyệt hủy đơn hàng đặc biệt" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-30" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Duyệt kế hoạch nhập kho" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-31" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Duyệt đổi/trả &amp;amp; Đền bù" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-32" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Theo dõi tiến độ đơn hàng" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-36" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Kiểm duyệt nội dung nâng cao" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-37" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Đánh giá hiệu suất nhân viên" vertex="1">
+          <mxGeometry height="80" width="220" x="840" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-7" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Nhập &amp;amp; Kiểm tra thông tin" vertex="1">
+          <mxGeometry height="80" width="250" x="325" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-8" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xác thực tài khoản" vertex="1">
+          <mxGeometry height="80" width="250" x="320" y="686" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-9" parent="wJqL4Nd8h97cT7dryBX3-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Đăng ký nhanh qua bên thứ ba" vertex="1">
+          <mxGeometry height="80" width="250" x="325" y="801" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-8" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="pvIXHo5WsjHGpsArsC4E-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Quản lý" vertex="1">
+          <mxGeometry height="60" width="30" x="1910" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-4" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-17">
+          <mxGeometry relative="1" x="-0.008" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-5" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iPpA-cJNljtujXD4XLMK-6" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-9" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Khách hàng" vertex="1">
+          <mxGeometry height="60" width="30" x="-320" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-71" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-74" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-84" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-10" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Nhân viên" vertex="1">
+          <mxGeometry height="80" width="70" x="900" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-15" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wJqL4Nd8h97cT7dryBX3-16" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-13" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="wJqL4Nd8h97cT7dryBX3-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-5" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.992;entryY=0.682;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="pvIXHo5WsjHGpsArsC4E-1">
+          <mxGeometry relative="1" x="-0.0011" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-6" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.976;entryY=0.658;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="pvIXHo5WsjHGpsArsC4E-2">
+          <mxGeometry relative="1" x="0.0004" as="geometry" />
+        </mxCell>
+        <mxCell id="pvIXHo5WsjHGpsArsC4E-7" edge="1" parent="1" source="wJqL4Nd8h97cT7dryBX3-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.951;entryY=0.661;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;" target="pvIXHo5WsjHGpsArsC4E-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-2" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=top;whiteSpace=wrap;" value="ERD - HE THONG QUAN LY WEBSITE BAN TRUYEN&lt;br&gt;&lt;font style=&quot;font-size:12px;font-weight:normal&quot;&gt;PK: khoa chinh | FK: khoa ngoai | Net lien: quan he chinh | Net dut: quan he voi Nhan vien/Quan ly (cung bang NGUOI_DUNG, phan biet qua vai_tro)&lt;br&gt;Mau: xanh duong = Tai khoan | xanh la = Truyen | cam = Don hang | vang = Khuyen mai/Gia | tim = Tuong tac/CSKH | do = Quan ly&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="1300" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-3" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="NGUOI_DUNG" vertex="1">
+          <mxGeometry height="270" width="270" x="340" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-4" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK nguoi_dung_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-5" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ten_dang_nhap VARCHAR(50) UNIQUE" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-6" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="email VARCHAR(100) UNIQUE" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-7" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="mat_khau_hash VARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-8" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ho_ten NVARCHAR(100)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-9" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_dien_thoai VARCHAR(15)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-10" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="dia_chi NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-11" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="vai_tro ENUM(KHACH_HANG, NV_NOI_DUNG, NV_CSKH, QUAN_LY)" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-12" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai ENUM(HOAT_DONG, KHOA)" vertex="1">
+          <mxGeometry height="22" width="270" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-13" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="da_xac_thuc BOOLEAN" vertex="1">
+          <mxGeometry height="22" width="270" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-14" parent="RITi60ixWS-mpZOIdXe6-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_tao DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-15" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="TAI_KHOAN_LIEN_KET" vertex="1">
+          <mxGeometry height="116" width="270" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-16" parent="RITi60ixWS-mpZOIdXe6-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK lien_ket_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-17" parent="RITi60ixWS-mpZOIdXe6-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-18" parent="RITi60ixWS-mpZOIdXe6-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="nha_cung_cap VARCHAR(30)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-19" parent="RITi60ixWS-mpZOIdXe6-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ma_nguoi_dung_ben_thu_ba VARCHAR(100)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-20" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="XAC_THUC_TOKEN" vertex="1">
+          <mxGeometry height="160" width="270" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-21" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK token_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-22" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-23" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="loai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-24" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ma_xac_thuc VARCHAR(100)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-25" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="han_su_dung DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-26" parent="RITi60ixWS-mpZOIdXe6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="da_su_dung BOOLEAN" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-27" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="GIO_HANG" vertex="1">
+          <mxGeometry height="94" width="270" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-28" parent="RITi60ixWS-mpZOIdXe6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK gio_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-29" parent="RITi60ixWS-mpZOIdXe6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT UNIQUE" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-30" parent="RITi60ixWS-mpZOIdXe6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_cap_nhat DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-31" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="CHI_TIET_GIO_HANG" vertex="1">
+          <mxGeometry height="138" width="270" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-32" parent="RITi60ixWS-mpZOIdXe6-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK ct_gio_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-33" parent="RITi60ixWS-mpZOIdXe6-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK gio_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-34" parent="RITi60ixWS-mpZOIdXe6-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK truyen_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-35" parent="RITi60ixWS-mpZOIdXe6-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK combo_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-36" parent="RITi60ixWS-mpZOIdXe6-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong INT" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-37" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="DON_HANG" vertex="1">
+          <mxGeometry height="270" width="270" x="340" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-38" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-39" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT (khach hang)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-40" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK voucher_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-41" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nhan_vien_xac_nhan_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-42" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_dat DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-43" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="dia_chi_giao NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-44" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="tong_tien DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-45" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="tien_giam DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-46" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="phuong_thuc_thanh_toan VARCHAR(30)" vertex="1">
+          <mxGeometry height="22" width="270" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-47" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai_thanh_toan VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-48" parent="RITi60ixWS-mpZOIdXe6-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai_don VARCHAR(30)" vertex="1">
+          <mxGeometry height="22" width="270" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-49" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="CHI_TIET_DON_HANG" vertex="1">
+          <mxGeometry height="160" width="270" x="340" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-50" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK ct_don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-51" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-52" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK truyen_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-53" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK combo_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-54" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong INT" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-55" parent="RITi60ixWS-mpZOIdXe6-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="don_gia DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-56" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="LICH_SU_TRANG_THAI_DON" vertex="1">
+          <mxGeometry height="160" width="270" x="340" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-57" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK ls_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-58" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-59" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nhan_vien_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-60" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(30)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-61" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ghi_chu NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-62" parent="RITi60ixWS-mpZOIdXe6-56" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="thoi_gian DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-63" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="DANH_GIA" vertex="1">
+          <mxGeometry height="204" width="270" x="680" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-64" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK danh_gia_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-65" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT (khach hang)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-66" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-67" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_sao TINYINT" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-68" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="noi_dung NVARCHAR(1000)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-69" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai_duyet VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-70" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_duyet_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-71" parent="RITi60ixWS-mpZOIdXe6-63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_tao DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-72" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="TIN_NHAN_HO_TRO" vertex="1">
+          <mxGeometry height="138" width="270" x="680" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-73" parent="RITi60ixWS-mpZOIdXe6-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK tin_nhan_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-74" parent="RITi60ixWS-mpZOIdXe6-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK khach_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-75" parent="RITi60ixWS-mpZOIdXe6-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nhan_vien_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-76" parent="RITi60ixWS-mpZOIdXe6-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="noi_dung NVARCHAR(1000)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-77" parent="RITi60ixWS-mpZOIdXe6-72" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="thoi_gian DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-78" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="KHIEU_NAI" vertex="1">
+          <mxGeometry height="204" width="270" x="680" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-79" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK khieu_nai_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-80" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_dung_id INT (khach hang)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-81" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK don_hang_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-82" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="noi_dung NVARCHAR(1000)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-83" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="phan_hoi NVARCHAR(1000)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-84" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-85" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nhan_vien_xu_ly_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-86" parent="RITi60ixWS-mpZOIdXe6-78" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_tao DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-87" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="YEU_CAU_HUY_DON" vertex="1">
+          <mxGeometry height="160" width="270" x="680" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-88" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK yc_huy_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-89" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-90" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ly_do NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-91" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-92" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_duyet_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-93" parent="RITi60ixWS-mpZOIdXe6-87" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_tao DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-94" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="DOI_TRA" vertex="1">
+          <mxGeometry height="182" width="270" x="680" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-95" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK doi_tra_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-96" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK don_hang_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-97" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="loai_yeu_cau ENUM(DOI, TRA, DEN_BU)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-98" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ly_do NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-99" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="tien_den_bu DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-100" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-101" parent="RITi60ixWS-mpZOIdXe6-94" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_duyet_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-102" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="TRUYEN" vertex="1">
+          <mxGeometry height="248" width="270" x="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-103" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-104" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ten_truyen NVARCHAR(200)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-105" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="tac_gia NVARCHAR(100)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-106" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="mo_ta NVARCHAR(2000)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-107" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="anh_bia VARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-108" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_hien_tai DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-109" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong_ton INT" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-110" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-111" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_tao_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-112" parent="RITi60ixWS-mpZOIdXe6-102" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_tao DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-113" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="CHUONG" vertex="1">
+          <mxGeometry height="182" width="270" x="1020" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-114" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK chuong_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-115" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-116" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_chuong INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-117" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="tieu_de NVARCHAR(200)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-118" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="noi_dung TEXT" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-119" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="cho_doc_thu BOOLEAN" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-120" parent="RITi60ixWS-mpZOIdXe6-113" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_dang DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-121" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="TRUYEN_DANH_MUC" vertex="1">
+          <mxGeometry height="72" width="270" x="1020" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-122" parent="RITi60ixWS-mpZOIdXe6-121" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-123" parent="RITi60ixWS-mpZOIdXe6-121" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK danh_muc_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-124" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="DANH_MUC" vertex="1">
+          <mxGeometry height="116" width="270" x="1020" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-125" parent="RITi60ixWS-mpZOIdXe6-124" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK danh_muc_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-126" parent="RITi60ixWS-mpZOIdXe6-124" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ten_danh_muc NVARCHAR(100)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-127" parent="RITi60ixWS-mpZOIdXe6-124" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="mo_ta NVARCHAR(255)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-128" parent="RITi60ixWS-mpZOIdXe6-124" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK danh_muc_cha_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-129" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="BANG_GIA" vertex="1">
+          <mxGeometry height="182" width="270" x="1020" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-130" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK bang_gia_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-131" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-132" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_ban DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-133" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_nhap DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-134" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_ap_dung DATE" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-135" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_ket_thuc DATE NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-136" parent="RITi60ixWS-mpZOIdXe6-129" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_cau_hinh_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-137" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="COMBO" vertex="1">
+          <mxGeometry height="160" width="270" x="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-138" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK combo_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-139" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ten_combo NVARCHAR(150)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-140" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="mo_ta NVARCHAR(500)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-141" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_combo DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-142" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-143" parent="RITi60ixWS-mpZOIdXe6-137" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_tao_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-144" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="CHI_TIET_COMBO" vertex="1">
+          <mxGeometry height="94" width="270" x="1360" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-145" parent="RITi60ixWS-mpZOIdXe6-144" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK combo_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-146" parent="RITi60ixWS-mpZOIdXe6-144" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-147" parent="RITi60ixWS-mpZOIdXe6-144" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-148" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="VOUCHER" vertex="1">
+          <mxGeometry height="226" width="270" x="1360" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-149" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK voucher_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-150" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ma_code VARCHAR(30) UNIQUE" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-151" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="loai_giam VARCHAR(10)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-152" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_tri_giam DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-153" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="don_toi_thieu DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-154" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luot_su_dung INT" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-155" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_bat_dau DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-156" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_het_han DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-157" parent="RITi60ixWS-mpZOIdXe6-148" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-158" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="FLASH_SALE" vertex="1">
+          <mxGeometry height="160" width="270" x="1360" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-159" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK flash_sale_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-160" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ten_chuong_trinh NVARCHAR(150)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-161" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_bat_dau DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-162" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_ket_thuc DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-163" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-164" parent="RITi60ixWS-mpZOIdXe6-158" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_tao_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-165" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="CHI_TIET_FLASH_SALE" vertex="1">
+          <mxGeometry height="116" width="270" x="1360" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-166" parent="RITi60ixWS-mpZOIdXe6-165" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK flash_sale_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-167" parent="RITi60ixWS-mpZOIdXe6-165" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-168" parent="RITi60ixWS-mpZOIdXe6-165" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_sale DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-169" parent="RITi60ixWS-mpZOIdXe6-165" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong_gioi_han INT" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-170" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8cecc;strokeColor=#b85450;swimlaneFillColor=#ffffff;" value="DANH_GIA_HIEU_SUAT" vertex="1">
+          <mxGeometry height="160" width="270" x="340" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-171" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK dg_hieu_suat_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-172" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nhan_vien_id INT (duoc danh gia)" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-173" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK quan_ly_id INT (nguoi danh gia)" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-174" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ky_danh_gia VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-175" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="diem DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-176" parent="RITi60ixWS-mpZOIdXe6-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="nhan_xet NVARCHAR(500)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-177" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8cecc;strokeColor=#b85450;swimlaneFillColor=#ffffff;" value="KE_HOACH_NHAP_KHO" vertex="1">
+          <mxGeometry height="160" width="270" x="680" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-178" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK ke_hoach_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-179" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_lap_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-180" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="FK nguoi_duyet_id INT NULL" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-181" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ngay_lap DATETIME" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-182" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="trang_thai VARCHAR(20)" vertex="1">
+          <mxGeometry height="22" width="270" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-183" parent="RITi60ixWS-mpZOIdXe6-177" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="ghi_chu NVARCHAR(500)" vertex="1">
+          <mxGeometry height="22" width="270" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-184" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8cecc;strokeColor=#b85450;swimlaneFillColor=#ffffff;" value="CT_KE_HOACH_NHAP_KHO" vertex="1">
+          <mxGeometry height="116" width="270" x="1020" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-185" parent="RITi60ixWS-mpZOIdXe6-184" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK ke_hoach_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-186" parent="RITi60ixWS-mpZOIdXe6-184" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;fontStyle=1;" value="PK,FK truyen_id INT" vertex="1">
+          <mxGeometry height="22" width="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-187" parent="RITi60ixWS-mpZOIdXe6-184" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="so_luong_nhap INT" vertex="1">
+          <mxGeometry height="22" width="270" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-188" parent="RITi60ixWS-mpZOIdXe6-184" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;fontSize=11;" value="gia_nhap_du_kien DECIMAL" vertex="1">
+          <mxGeometry height="22" width="270" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-189" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-15" value="lien ket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-190" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-20" value="xac thuc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-191" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmandOne;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-27" value="so huu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-192" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-31" value="chua">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-193" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-194" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-195" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-37" value="dat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-196" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-37" value="xac nhan (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-197" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-148" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-37" value="ap dung">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-198" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-49" value="gom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-199" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-200" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-201" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-56" value="co">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-202" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-56" value="cap nhat (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-203" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-87" value="co">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-204" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-87" value="duyet (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-205" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-94" value="co">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-206" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-94" value="duyet (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-207" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-63" value="viet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-208" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-63" value="nhan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-209" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-63" value="duyet (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-210" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-78" value="gui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-211" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-78" value="lien quan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-212" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-78" value="xu ly (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-213" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-72" value="khach gui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-214" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-72" value="NV tra loi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-215" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-102" value="tao (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-216" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-113" value="gom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-217" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-121" value="thuoc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-218" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-121" value="phan loai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-219" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-129" value="co">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-220" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-129" value="cau hinh (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-221" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-137" value="tao (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-222" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-144" value="gom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-223" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-144" value="thuoc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-224" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-158" value="thiet lap (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-225" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-158" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-165" value="gom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-226" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-165" value="ap dung">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-227" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-177" value="lap (NV)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-228" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERzeroToOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-177" value="duyet (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-229" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-177" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-184" value="gom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-230" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;strokeColor=#333333;" target="RITi60ixWS-mpZOIdXe6-184" value="nhap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-231" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-170" value="duoc danh gia">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RITi60ixWS-mpZOIdXe6-232" edge="1" parent="1" source="RITi60ixWS-mpZOIdXe6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;startArrow=ERmandOne;endArrow=ERmany;startFill=0;endFill=0;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#888888;" target="RITi60ixWS-mpZOIdXe6-170" value="danh gia (QL)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
